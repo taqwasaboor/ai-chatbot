@@ -1,0 +1,22 @@
+#yhe folder python dependecies store krta hai, har comp ka alag alag hota hai isliyay ise reposiotory main add nahi krte hain
+venv/
+env/
+
+#.env file main secret cheezain hoti hain jaisay k (API keys, password etc)
+.env
+
+#jab python code chalta hai tou yeh auto files banta hai speed badhnae k liyay, humain yeh files repo main nahi chahiyay
+__pycache__/
+*.py[cod]
+*$py.class
+*.store
+
+#ide config
+#yeh folder visual studio aur pycharm ki perosnal settigns hoti hain, har developer ki alag alag hoti hain
+.vscode/
+.idea/
+
+#opertaing file system
+#yeh file system khud banata hai mac ya windows,inka code se koi lena dena nahi hota hai
+.DS_Store
+Thumbs.db
